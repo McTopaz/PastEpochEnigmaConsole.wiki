@@ -6,4 +6,5 @@ In this level the player can locate the:
 * The document archive.
 
 This level requires the player to:
-* 
+* ...
+* Head up to next level.
