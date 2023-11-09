@@ -7,4 +7,4 @@ The level requires you to:
 * Use the flashlight in a dark room to find a looked door and an open door way.
 * Pick up a thrown away key card.
 * Use the key card to open the looked door.
-* Find the stairs up to next level.
+* Head up to next level.
