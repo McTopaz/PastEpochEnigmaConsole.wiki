@@ -1,5 +1,5 @@
 The air intake is where the game starts.
-This level leads up to the basement's elimination system level.
+This level ends with up to the basement's elimination system level.
 
 This level is designed to help the player get custom to main controls.
 The level requires you to:
