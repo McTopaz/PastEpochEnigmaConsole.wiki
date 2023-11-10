@@ -2,7 +2,8 @@ The air intake is where the game starts.
 This floor ends with the basement's _Elimination system_ floor.
 
 This floor is designed to help the player get custom to main controls.
-The floor requires you to:
+
+This floor requires the player to:
 * Pass through some rooms
 * Use the flashlight in a dark room to find a looked door and an open door way.
 * Pick up a thrown away key card.
