@@ -7,7 +7,7 @@ In this level the player can locate the:
 * Reception.
 * Control room for the locking system.
 
-This level requires the player to:
+This floor requires the player to:
 * Avoid guard.
 * Reprogram the key-card to get access to the entire building.
 * Head up to next level.
