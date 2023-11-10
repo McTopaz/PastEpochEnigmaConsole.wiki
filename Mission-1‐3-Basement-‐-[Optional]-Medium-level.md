@@ -8,5 +8,5 @@ This floor requires the player to:
 * Find the dressing room.
 * Replace the previous key-card with a key-card in a jacket's pocket.
 * Use the new key-card to gain further access.
-* Head up to next level.
+* Head up to next floor.
 * Stun guard to sneak by.
