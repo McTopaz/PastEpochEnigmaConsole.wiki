@@ -6,7 +6,7 @@ This is main console design in-game. It should not be passed for the menu consol
 * Empty line
 * Input field
 
-# Header: 
+# Header
 * Five rows and two columns.
 * Column one contains of the game's title and the version:
     * Three spaces margin before and after the title.
@@ -16,7 +16,7 @@ This is main console design in-game. It should not be passed for the menu consol
     * A symbol to pause the game.
 * There should be a separator line between the columns.
 
-# Game screen:
+# Game screen
 * This section contains of 16x5 rooms.
 * Each room has a size of 6x4 characters and a wall at the top and left edges.
 * At the right edge is a wall.
