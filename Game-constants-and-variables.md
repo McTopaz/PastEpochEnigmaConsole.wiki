@@ -16,17 +16,18 @@ _Keeps a record of base game data, such as difficult level and mode._
 _Keeps a record of a mission data, such as game data, floors and tasks._
 * GameData [Reference]
 * Floors [List]
+* CurrentFloor [int]
 * Awarness [Awarness]
 * Tasks [List]
 ***
 # Floor
-_Keeps a record of a floor, such as the game data and rooms._
+_Keeps a record of a floor, such as the game data, rooms and player position._
 * GameData [Reference]
 * Awarness [Awarness]
-* Rooms [][]
+* Rooms [int][int]
+* PlayerPosition [int][int]
 ***
 # Room
-_Keeps a record of a room, such as the game data and rooms._
-* Size [][]
+_Keeps a record of a room, such as _
 * IsStart [bool]
 * IsStop [bool]
