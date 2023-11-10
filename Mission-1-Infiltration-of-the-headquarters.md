@@ -22,11 +22,11 @@ Your tasks are:
 
 # Structure
 * Floor top:		Floor with clue to where about of <evil>
-* Floor MEDIUM:		Extra floor for MEDIUM difficult level.
+* Floor HARD:		Extra floor for _Hard_ difficult level.
 * Floor 1:		Conference room with list of energy cells.
 * Entrance floor:	Security, reception and control room for locking system.
 * Basement 1:		Time machine and document archive.
-* Basement HARD:	Extra basement floor for HARD difficulty level.
+* Basement Medium:	Extra basement floor for _Medium_ and _Hard_ difficulty level.
 * Basement #:		Elimination system and sub-central.
 * Basement bottom:	Air intake.
 ***
