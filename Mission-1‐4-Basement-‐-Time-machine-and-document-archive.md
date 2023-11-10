@@ -1,13 +1,13 @@
-On this level the player comes from ether the:
-* The _Elimination system_ level.
-* Optional basement's _Hard_ level.
+On this floor the player comes from ether the:
+* The _Elimination system_ floor.
+* Optional basement's _Medium_ floor.
 
-This level ends in the _Entrance level_.
+This floor ends in the _Entrance level_.
 
-In this level the player can locate the:
+In this floor the player can locate the:
 * The time machine.
 * The document archive.
 
-This level requires the player to:
+This floor requires the player to:
 * Investigate how many energy cells are removed from the time machine.
-* Head up to next level.
+* Head up to next floor.
