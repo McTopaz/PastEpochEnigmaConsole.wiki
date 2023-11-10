@@ -6,7 +6,6 @@ This level requires the player to:
 * Break open doors.
 * Return to the dressing room (optional Medium floor in basement) and get dressed as a guard captain.
 * Read the list of commands for guards.
-* Sound the alarm at the _Entrance floor_.
-* Order all guards to take a break.
+* Order guards to take a break.
 * Head up to next level.
 * Stun guard to sneak by.
