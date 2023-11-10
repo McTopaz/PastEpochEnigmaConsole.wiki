@@ -1,4 +1,4 @@
-| ALias | Name | Description |
+| Alias | Name | Description |
 | --- | ----------- | ---|
 | _time machine_ | Time machine> | The time machine to travel to the past. |
 | _archive_ | Archive | The archive with all documentation for the time machine. |
