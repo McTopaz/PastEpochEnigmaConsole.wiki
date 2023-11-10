@@ -1,6 +1,6 @@
 | Alias | Name | Description |
 | --- | ----------- | ---|
-| _time machine_ | Time machine> | The time machine to travel to the past. |
+| _time machine_ | Time machine | The time machine to travel to the past. |
 | _archive_ | Archive | The archive with all documentation for the time machine. |
 | _tech-device_ | N/A | A small pocket device containing the map and other useful functions. |
 | _chronometer_ | Chronometer | A functionality in the _tech-device_ to get time and date by the movements of the starts. |
