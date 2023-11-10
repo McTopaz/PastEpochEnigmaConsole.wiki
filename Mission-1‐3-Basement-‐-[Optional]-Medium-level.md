@@ -1,7 +1,8 @@
-On this level the player comes from the basement's _Elimination system_ level.
-This level ends in the _Basement level 1_ Time machine and the documentation archive.
+On this floor the player comes from the basement's _Elimination system_ floor.
 
-This level requires the player to:
+This floor ends in the _Basement floor 1_ Time machine and the documentation archive.
+
+This floor requires the player to:
 * Prevent get captured by guards.
 * Break open doors.
 * Find the dressing room.
