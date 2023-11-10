@@ -1,16 +1,16 @@
-On this level the player comes from the air intake level.
-This level ends either in:
-* The _Basement level 1_ for _Normal_ and _Medium_ difficult levels.
-* The extra basement level for _Hard_ difficult setting.
+On this floor the player comes from the air intake floor.
+This floor ends either in:
+* The _Basement floor 1_ for _Normal_ and _Medium_ difficult levels.
+* The extra basement floor for _Medium_ difficult setting.
 
-This level requires the player to:
-* Open a locked door with the key-card from the _Air intake_ level.
+This floor requires the player to:
+* Open a locked door with the key-card from the _Air intake_ floor.
 * Break up a closed door with a crowbar.
-* Head up to next level.
+* Head up to next floor.
 
-This level contains the Elimination system and a sub-central rooms.
-In the room with the _Elimination system_ the player can activate the system either:
-* Before all tasks are completed. This will end the game.
-* After all task are completed. The game will continue to _Part 2_.
+This floor contains the _Elimination system_ and a sub-central rooms.
+In the _Elimination system_ room the player can activate the system either:
+* Before all tasks are completed. This will be game over.
+* After all task are completed. Start the count down timer to force the player to return to exit at the _Air intake floor_.
 
 
