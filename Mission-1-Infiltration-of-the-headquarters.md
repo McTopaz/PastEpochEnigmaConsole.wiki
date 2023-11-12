@@ -7,14 +7,14 @@ Your tasks are:
 
 1. Infiltrate the headquarters and get access to all rooms.
 2. Find the list of all lost energy cells.
-3. Find out the where about of <evil>.
+3. Find out the where about of _evil_.
 4. Activate the elimination system and return to the air intake.
 
 * The council doesn't allow violence or that any human get harmed or killed.
 * You are allowed to use the tools you been given by the council or what you find by yourself.
 * Use the stun gun to stun guards and sneak by.
-* Use the <tech-device> to examine and report.
-* The vituall map in the <tech-device> show useful information.
+* Use the _tech-device_ to examine and report.
+* The virtual map in the _tech-device_ show useful information.
 * Door locks are presumed to be looked and you have to find access for them.
 * Don't enable the elimination system until you have completed all other tasks. The elimination system will cause all people to faint for a couple of hours. You have a short time before the elimination system will cause everybody to faint. In this time you have to get back to the air intake.
 
