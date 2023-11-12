@@ -34,7 +34,7 @@ I flera försök försök har religionerna försökt sabotera maskinen.
 Alla sabotageförsök har stoppats eller undvikts av rådets vakter.
 
 
-En kort tid bakåt har <evil> lyckats med våld störta rådet och tagit kontroll över maskinen i rådets högkvarter.
+Nyligen har <evil> lyckats med våld störta rådet och tagit kontroll över maskinen i rådets högkvarter.
 <evil> är en galen affärsman som är utsänd av en av de religionerna.
 Nu har denna religion genom <evil> fått kontroll över maskinen och inga mer tidsresor tillåts.
 
