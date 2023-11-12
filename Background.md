@@ -35,7 +35,7 @@ Alla sabotageförsök har stoppats eller undvikts av rådets vakter.
 
 
 Nyligen har _evil_ lyckats med våld störta rådet och tagit kontroll över maskinen i rådets högkvarter.
-<evil> är en galen affärsman som är utsänd av en av de religionerna.
+_evil_ är en galen affärsman som är utsänd av en av de religionerna.
 Nu har denna religion genom _evil_ fått kontroll över maskinen och inga mer tidsresor tillåts.
 
 Rådet har skickat ut spioner till sitt tidigare högkvarter och infiltrerat byggnaden så pass att följande blivit känt:
