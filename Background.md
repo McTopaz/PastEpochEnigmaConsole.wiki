@@ -43,7 +43,7 @@ Rådet har skickat ut spioner till sitt tidigare högkvarter och infiltrerat byg
   Tekniker till tidsmaskinen har bedömt att tidsresor är möjliga men bara ett begränsat antal. Ingen vet exakt hur många.
 * Det ska finnas en hemlig lista som anger var de försvunna energicellerna finns.
 * _evil_ har fått tag i en av de få kontrollenheter som styr maskinen men är spårlöst försvunnen.
-* De ryktas att _evil_ själv vill styra maskinen och ändra historien till sin egen fördel.
+* Det ryktas att _evil_ själv vill styra maskinen och ändra historien till sin egen fördel.
 
 Rådet anar också att den religion som har kontroll av maskinen kommer använda den för att ändra historien
 till sin egen fördel utan att tänka på eventuella konsekvenser.
