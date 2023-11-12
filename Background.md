@@ -41,7 +41,7 @@ Nu har denna religion genom _evil_ fått kontroll över maskinen och inga mer ti
 Rådet har skickat ut spioner till sitt tidigare högkvarter och infiltrerat byggnaden så pass att följande blivit känt:
 * Flera av tidsmaskinens energiceller är spårlöst borta. Det framgår inte hur många men tillräckligt många för att begränsa maskinen.
   Tekniker till tidsmaskinen har bedömt att tidsresor är möjliga men bara ett begränsat antal. Ingen vet exakt hur många.
-* Det ska finna en hemlig lista som anger var de försvunna energicellerna finns.
+* Det ska finnas en hemlig lista som anger var de försvunna energicellerna finns.
 * _evil_ har fått tag i en av de få kontrollenheter som styr maskinen men är spårlöst försvunnen.
 * De ryktas att _evil_ själv vill styra maskinen och ändra historien till sin egen fördel.
 
