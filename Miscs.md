@@ -6,9 +6,9 @@
 | _tech-device_ | N/A | A small pocket device containing the map and other useful functions. |
 | _chronometer_ | Chronometer | A functionality in the _tech-device_ to get time and date by the movements of the starts. |
 | _stun-gun_ | Stun gun | A gun to stun a person for a short while. |
-| _key card_ | Operator card | Basic access to few locked doors |
-| _key card_ | Manager card | Moderate access to many locked doors |
-| _key card_ | Administrator card | Access to all locked doors |
+| _key card_ | Operator card | Basic access to few locked doors. |
+| _key card_ | Manager card | Moderate access to many locked doors. |
+| _key card_ | Administrator card | Access to all locked doors. |
 ***
 # Names
 | Alias | Name | Description |
