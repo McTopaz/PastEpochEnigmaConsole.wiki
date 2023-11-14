@@ -28,7 +28,7 @@ Your tasks are:
 | Floor | Conference | List of location of the energy cells. |
 | Entrance | Entrance |	Security, reception and control room for locking system. |
 | Basement | Time machine | Location of the time machine and document archive. |
-| Optional | Medium | TBA |
+| Optional | Medium | Upgrade the key-card. |
 | Basement | Elimination system | Location of the elimination system |
 | Basement | Air intake | Start and end of the mission. |
 ***
