@@ -20,3 +20,4 @@
 | X | Y | Z |
 | --- | ----------- | ---|
 | Titles | Cybermedium | https://patorjk.com/software/taag/#p=display&f=Cybermedium&t=Mission%201 |
+| Icons | Unicode | https://www.compart.com/en/unicode/ |
