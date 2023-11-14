@@ -19,14 +19,16 @@ Your tasks are:
 * Don't enable the elimination system until you have completed all other tasks. The elimination system will cause all people to faint for a couple of hours. You have a short time before the elimination system will cause everybody to faint. In this time you have to get back to the air intake.
 
 ***
-
 # Structure
-* Floor top:		Floor with clue to where about of <evil>
-* Floor HARD:		Extra floor for _Hard_ difficult level.
-* Floor 1:		Conference room with list of energy cells.
-* Entrance floor:	Security, reception and control room for locking system.
-* Basement 1:		Time machine and document archive.
-* Basement Medium:	Extra basement floor for _Medium_ and _Hard_ difficulty level.
-* Basement #:		Elimination system and sub-central.
-* Basement bottom:	Air intake.
+
+| Placement | Name | Description |
+| ----------- | ----------- |-----|
+| Floor | Office | Clue to wheraeabouts of _evil_. |
+| Optional | Hard | Turn into a guard captain. |
+| Floor | Conference | List of location of the energy cells. |
+| Entrance | Entrance |	Security, reception and control room for locking system. |
+| Basement | Time machine | Location of the time machine and document archive. |
+| Optional | Medium | TBA |
+| Basement | Elimination system | Location of the elimination system |
+| Basement | Air intake | Start and end of the mission. |
 ***
