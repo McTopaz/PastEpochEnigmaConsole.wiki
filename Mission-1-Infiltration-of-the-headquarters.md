@@ -23,7 +23,7 @@ Your tasks are:
 
 | Placement | Name | Description |
 | ----------- | ----------- |-----|
-| Floor | Office | Clue to wheraeabouts of _evil_. |
+| Floor | Office | Clue to whereabouts of _evil_. |
 | Optional | Hard | Turn into a guard captain. |
 | Floor | Conference | List of the missing energy cells. |
 | Entrance | Entrance |	Security, reception and control room for locking system. |
