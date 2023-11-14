@@ -25,7 +25,7 @@ Your tasks are:
 | ----------- | ----------- |-----|
 | Floor | Office | Clue to wheraeabouts of _evil_. |
 | Optional | Hard | Turn into a guard captain. |
-| Floor | Conference | List of location of the energy cells. |
+| Floor | Conference | List of the missing energy cells. |
 | Entrance | Entrance |	Security, reception and control room for locking system. |
 | Basement | Time machine | Location of the time machine and document archive. |
 | Optional | Medium | Upgrade the key-card. |
