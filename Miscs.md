@@ -16,7 +16,7 @@
 | _evil_ | Syrian Snyder | The main antagonist which is hired by a religion to taken control of the headquarter and has stolen some energy cells from the time machine. |
 | _hero_ | N/A | N/A | The protagonist which is a spy for the council to take back the headquarter and find the missing energy cells and arrest the _evil_. |
 
-# Graphical profile
+# URLs
 | Name | Setting | URL |
 | --- | ----------- | ---|
 | Titles | Cybermedium | https://patorjk.com/software/taag/#p=display&f=Cybermedium&t=Mission%201 |
